@@ -19,8 +19,8 @@ really happened to the writer, and lands cleanly on a first read.
 ## Why this line
 
 - **On the exact moment**: two minutes of typing dots, then nothing — the message that never arrives.
-- **The turn**: instead of guessing what the message said, the mind drifts to a fork that, unlike
-  the typist, actually finishes what it starts.
+- **The turn**: instead of guessing what the message said, the mind drifts to a fork that,
+  unlike the typist, actually finishes what it starts.
 - **One believable detail**: the same fork, washed yet again — a small, lived-in kitchen moment.
 
 ## What the program does
